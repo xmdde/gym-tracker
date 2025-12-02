@@ -42,7 +42,7 @@ class WorkoutSet:
     def __init__(self, db):
         self.db = db
 
-    def add(self, workout_id: int, exercise_id: int, set_num: int, reps: int, weight):
+    def add(self, workout_id: int, exercise_id: int, set_num: int, reps: int, weight: float):
         self.db.execute("""
             INSERT INTO sets (workout_id, exercise_id, set_num, reps, weight)
             VALUES (?, ?, ?, ?, ?)
